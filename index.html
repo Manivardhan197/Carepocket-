@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Care Pocket - Offline Healthcare Assistant</title>
+    <!-- Use Inter font for a modern look -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header class="app-header">
+            <div class="logo">
+                <div class="icon-glow-wrapper">
+                    <i class="fa-solid fa-heart-pulse"></i>
+                </div>
+                <div>
+                    <h1>Care Pocket</h1>
+                    <p class="subtitle">Offline Healthcare Assistant</p>
+                </div>
+            </div>
+            <div class="status-indicator">
+                <span class="dot offline-dot"></span>
+                <span class="status-text">Offline Ready</span>
+            </div>
+        </header>
+
+        <main class="chat-container">
+            <div class="chat-box" id="chat-box">
+                <!-- Chat messages will be injected here via JavaScript -->
+            </div>
+        </main>
+
+        <footer class="input-container">
+            <div class="input-wrapper">
+                <button class="icon-btn" id="voice-btn" title="Voice Input (Speech Recognition)">
+                    <i class="fa-solid fa-microphone"></i>
+                </button>
+                <input type="text" id="user-input" placeholder="Describe your symptoms... (e.g., I have a high fever)" autocomplete="off">
+                <input type="file" id="camera-input" accept="image/*" capture="environment" style="display: none;">
+                <button class="icon-btn" id="camera-btn" title="Analyze Image (Skin, Wounds, Eyes)">
+                    <i class="fa-solid fa-camera"></i>
+                </button>
+                <button class="send-btn" id="send-btn">
+                    <i class="fa-solid fa-paper-plane"></i>
+                </button>
+            </div>
+            <p class="footer-disclaimer">Care Pocket provides preliminary guidance and does not replace professional medical diagnosis.</p>
+        </footer>
+    </div>
+    
+    <!-- Load JS Data first, then logical app script -->
+    <script src="dataset.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
